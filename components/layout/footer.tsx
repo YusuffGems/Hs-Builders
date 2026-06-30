@@ -85,14 +85,47 @@ export function Footer() {
 
       <div className="border-t border-secondary-900">
         <Container className="flex flex-col items-center justify-between gap-4 py-6 text-xs text-secondary-500 sm:flex-row">
-          <p>© {new Date().getFullYear()} {siteConfig.name}. All rights reserved.</p>
-          <div className="flex gap-6">
-            {footerLinks.legal.map((l) => (
-              <Link key={l.href} href={l.href} className="hover:text-white">
-                {l.label}
-              </Link>
-            ))}
-          </div>
+          <div className="border-t border-secondary-900">
+  <Container className="py-6">
+    <div className="grid grid-cols-1 items-center gap-4 md:grid-cols-3">
+
+      {/* Left */}
+      <div className="text-center text-xs text-secondary-500 md:text-left">
+        © {new Date().getFullYear()} {siteConfig.name}. All rights reserved.
+      </div>
+
+      {/* Center */}
+      <div className="flex justify-center">
+        <a
+          href="https://www.yusuffux.com"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="group inline-flex items-center gap-2 rounded-full border border-primary-500/30 bg-primary-500/10 px-5 py-2 text-sm font-semibold text-primary-400 transition-all duration-300 hover:scale-105 hover:border-primary-500 hover:bg-primary-500 hover:text-white"
+        >
+          ✨ Crafted &amp; Developed by
+          <span className="font-bold underline underline-offset-4">
+            YusuffGems
+          </span>
+        </a>
+      </div>
+
+      {/* Right */}
+      <div className="flex justify-center gap-6 text-xs md:justify-end">
+        {footerLinks.legal.map((l) => (
+          <Link
+            key={l.href}
+            href={l.href}
+            className="text-secondary-500 transition-colors hover:text-white"
+          >
+            {l.label}
+          </Link>
+        ))}
+      </div>
+
+    </div>
+  </Container>
+</div>
+          
         </Container>
       </div>
     </footer>
