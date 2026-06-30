@@ -5,8 +5,8 @@ export const siteConfig = {
     "HS Builders & Interior delivers premium construction and interior design services — from residential homes to commercial spaces — engineered for durability, designed for elegance.",
   url: process.env.NEXT_PUBLIC_SITE_URL || "https://hsbuildersinterior.com",
   email: process.env.NEXT_PUBLIC_CONTACT_EMAIL || "info@hsbuildersinterior.com",
-  phone: process.env.NEXT_PUBLIC_CONTACT_PHONE || "+91-9999999999",
-  address: "No. 12, Anna Salai, Chennai, Tamil Nadu 600002, India",
+  phone: process.env.NEXT_PUBLIC_CONTACT_PHONE || "+91 81242 01301",
+  address: " 37 Alim Nagar, Ambai Main Road, Palayamkottai, Tirunelveli - 627002, Tamil Nadu, India",
   social: {
     facebook: "https://facebook.com/hsbuildersinterior",
     instagram: "https://instagram.com/hsbuildersinterior",
